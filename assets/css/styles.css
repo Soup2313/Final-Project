@@ -6,7 +6,6 @@ body{
     align-items: center;
     height: 100vh;
     background: #2658d6
-    font-family: "Bubblegum", "san-serif";
 }
 
 .Alert_msg
@@ -30,12 +29,12 @@ body{
 .btn_box
 {
 position: absolute;
-width: 100%
+width: 100%;
 height: 40px;
 background: #009;
 display: flex;
 justify-content: right;
-allign-items: center;
+align-items: center;
 border-radius: 8px 8px 0 0;
 }
 
