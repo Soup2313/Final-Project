@@ -1,55 +1,83 @@
 /* styles.css */
 
 body{
+    margin: 0;
+    padding: 0;
+    background: url(../img/Windows_Background.png);
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
     display: flex;
-    justify-content: center;
     align-items: center;
-    height: 100vh;
-    background: #2658d6
+    justify-content: center;
 }
 
-.Alert_msg
-{
-    position: absolute;
-    top: 100px;
-    padding: 10px;
-    cursor: pointer;
+.terms-box {
+max-width: 400px;
+background-color: #111;
+color: #fff;
+font-family: "Bubblegum+Sans&display", Arial, Helvetica, sans-serif;
+padding: 60px 30px;
 }
 
-.content_box
-{
-    position: absolute;
-    width: 350px;
-    height: 200px;
-    background: white;
-    border-radius: 8px;
-    border: 5px solid #ecf0f3;
+.terms-text{
+    padding: 0 20px;
+    height: 400px;
+    overflow-y: auto;
+    font-size: 14px;
+    font-weight: 500;
+    color: #f1f1f1;
 }
 
-.btn_box
-{
-position: absolute;
-width: 100%;
-height: 40px;
-background: #009;
-display: flex;
-justify-content: right;
-align-items: center;
-border-radius: 8px 8px 0 0;
+.terms-text::-webkitscrollbar{
+    width: 2px;
+    background-color: #282828;
 }
 
-.icon_box
-{
-    position: absolute;
-    margin-right: 10px;
-    cursor: pointer;
+.terms-text::-webikt-scrollbar-thumb{
+    background-color: #d13639;
+}
 
+.terms-text h2{
+    text-transform: uppercase;
 }
-p
-{
-    position: absolute;
-    width: 95%;
-    height: 200px;
-    padding: 10px;
-    top: 40px;
+
+.terms-text h4{
+    font-size: 13px;
+    text-align center;
+    padding: 0 4px;
 }
+
+.terms-text h4 span {
+color: #d13639;
+}
+
+.buttons{
+    display: flex;
+    padding: 0 20px;
+    justify-content: space-between;
+}
+
+.btn{
+    height: 50px;
+    width: calc(50% - 6px);
+    border: 0;
+    border-radius: 6px;
+    font-size: 19px;
+    font-weight: 500;
+    color: #fff;
+    transition: .3s linear;
+    cursor: pointer; 
+}
+
+.red-btn{
+    background-color: #d13639;
+}
+
+.gray-btn{
+background-color: #282828;
+}
+
+.btn:hover{
+opacity: .6;
+} 
