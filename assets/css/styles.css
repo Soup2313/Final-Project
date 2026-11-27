@@ -5,11 +5,7 @@ body{
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-image: url(../img/Windows_Background.png);
-    background-repeat: non-repeat;
-    background-position: center;
-    background-size: cover;
-    color: #fada5f
+    background: #2658d6
     font-family: "Bubblegum", "san-serif";
 }
 
