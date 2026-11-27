@@ -3,7 +3,7 @@
 body{
     margin: 0;
     padding: 0;
-    background: url(../img/Windows_Background.png);
+    background: #FFFDD0
     background-position: center;
     background-size: cover;
     min-height: 100vh;
