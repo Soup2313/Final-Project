@@ -4,7 +4,7 @@ body{
     padding: 0;
     background: url(../img/Windows_Background.png);
     background-position: center;
-    background-repeat: no-repeat;
+    background-size: cover;
     min-height: 100vh;
     display: flex;
     align-items: center;
