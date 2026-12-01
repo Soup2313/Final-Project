@@ -82,3 +82,46 @@ background-color: #282828;
 .btn:hover{
 opacity: .6;
 } 
+
+.Alert_msg {
+    postion: absolute;
+    top:100px;
+    padding: 10px;
+    cursor: pointer;
+     
+
+}
+
+.content_box{
+    position: absolute;
+    width: 350px;
+    height: 200px;
+    background: white;
+    border-radius: 8px;
+    border: 5px solid #ecf0f3;
+}
+
+.btn_box{
+    position: absolute;
+    width: 100%;
+    height: 40px;
+    background: #009;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    border-radius: 8px 8px 0 0;
+}
+
+.icon_btn{
+    position: absolute;
+    margin-right: 10px;
+    cursor: pointer;
+}
+ul
+{
+    position: absolute;
+    width: 95%;
+    height: 200px;
+    padding: 20px;
+    top: 40px;
+}
