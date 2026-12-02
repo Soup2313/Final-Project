@@ -56,7 +56,7 @@ color: #d13639;
     display: flex;
     padding: 0 20px;
     justify-content: space-between;
-    background-image: url(../img/Folder_PNG.png)
+   
 }
 
 .btn{
@@ -88,6 +88,9 @@ opacity: .6;
     top:100px;
     padding: 10px;
     cursor: pointer;
+    background: #FFE9A2;
+    border: 2px solid #000;
+    
      
 
 }
