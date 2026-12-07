@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Final Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+    <audio controls autoplay style="display:none" src="assets/img/RESIDENT EVIL 2 Remake - Save Room Theme (1 HOUR EXTENDED).mp3"></audio>
+
+    <div class="container">
+      <div class="image-container">
+        <div class="image"><img src="assets/img/The_Truth.png" alt="" /></div>
+       
+
+            
+
+
+       
+      </div>
+
+      <div class="popup-image">
+        <span>&times;</span>
+        <img src="" alt="" />
+      </div>
+    </div>
+
+    <script>
+      document.querySelectorAll(".image img").forEach(image => {
+        image.onclick = () => {
+          document.querySelector(".popup-image").style.display = "block";
+          document.querySelector(".popup-image img").src =
+            image.getAttribute("src");
+        };
+      });
+
+      document.querySelector(".popup-image span").onclick = () => {
+        document.querySelector(".popup-image").style.display = "none";
+      };
+    </script>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
